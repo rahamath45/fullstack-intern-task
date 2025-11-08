@@ -13,7 +13,7 @@ app.use(cors())
 app.use(express.json());
 
 app.use("/api/auth",authRoutes);
-app.use("/api/template",templateRoutes);
+app.use("/api/templates",templateRoutes);
 app.use("/api/favorites",favoriteRoutes)
 
 app.use(errorhandler)
