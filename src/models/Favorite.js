@@ -7,7 +7,7 @@ const favoriteSchema = new Schema({
         ref:"User",
         required:true
     },
-    templatedId:{
+    templateId:{
         type:Schema.Types.ObjectId,
         ref:"Template",
         required:true
